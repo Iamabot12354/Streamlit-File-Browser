@@ -1,5 +1,5 @@
 #### Video
-
+https://github.com/Iamabot12354/Streamlit-File-Browser/blob/main/2026-12-12%2022-53-35.mp4
 
 #### Project Description
 This project was created as a very simple light file browser for linux and may run on macOS not sure, it can browse through the file system and starts at / on start. It identifies the difference between folders and files and identifies this through different icons depending on which one it is
